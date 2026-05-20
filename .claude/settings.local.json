@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git -C /mnt/c/Projects/uigen branch -m main)",
+      "Bash(git -C /mnt/c/Projects/uigen status)",
+      "Bash(git *)"
+    ]
+  }
+}
